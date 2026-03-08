@@ -1,0 +1,5 @@
+{
+  "name": "VietQR Pro",
+  "description": "A professional tool to generate standardized VietQR codes for instant bank transfers in Vietnam. Features a modern fintech UI, bank lookup, and instant download capabilities.",
+  "requestFramePermissions": []
+}
